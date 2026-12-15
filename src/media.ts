@@ -2,7 +2,8 @@
 
 export const media = {
   keitruck: '/media/keitruck.jpg',
-  wanychatLogo: '/media/wanychat.png',
+  // Logo Wanychat terbaru (maskot kucing di ubin hijau, sama dengan web/public/brand/logo-icon.png di repo wanychat)
+  wanychatLogo: '/media/wanychat-logo.png',
   og: '/og.jpg',
 }
 

@@ -196,8 +196,19 @@ export function Products() {
             </p>
             <p className="official rv" style={d(140)}>
               <img src="/brand/instagram.png" alt="Instagram" width={22} height={22} loading="lazy" />
+              <img src="/brand/facebook.png" alt="Facebook" width={22} height={22} loading="lazy" />
               <img src="/brand/tiktok.png" alt="TikTok" width={22} height={22} loading="lazy" />
+              <img src="/brand/whatsapp.png" alt="WhatsApp" width={22} height={22} loading="lazy" />
               <span>{wanychat.official}</span>
+            </p>
+            <p className="official follow rv" style={d(150)}>
+              <span>{wanychat.follow}:</span>
+              <a href={LINKS.wanychatInstagram} target="_blank" rel="noopener">
+                <img src="/brand/instagram.png" alt="" width={18} height={18} loading="lazy" /> {LINKS.wanychatInstagramHandle}
+              </a>
+              <a href={LINKS.wanychatTiktok} target="_blank" rel="noopener">
+                <img src="/brand/tiktok.png" alt="" width={18} height={18} loading="lazy" /> {LINKS.wanychatTiktokHandle}
+              </a>
             </p>
             <div className="btns rv" style={d(160)}>
               <a className="btn btn-primary" href={LINKS.wanychat} target="_blank" rel="noopener">
@@ -364,6 +375,14 @@ function Thumb({ kind }: { kind: Copy['notes']['items'][number]['thumb'] }) {
     return (
       <div className="thumb th-wany">
         <img src={media.wanychatLogo} alt="" loading="lazy" />
+      </div>
+    )
+  if (kind === 'wa')
+    return (
+      <div className="thumb th-wany th-wa">
+        <img src={media.wanychatLogo} alt="" loading="lazy" />
+        <span className="th-plus">+</span>
+        <img className="wa" src="/brand/whatsapp.png" alt="" loading="lazy" />
       </div>
     )
   if (kind === 'grid')

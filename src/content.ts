@@ -10,16 +10,21 @@ export const LINKS = {
   contact: '/contact',
   instagram: 'https://instagram.com/remot.in',
   instagramHandle: '@remot.in',
+  // Akun resmi Wanychat
+  wanychatInstagram: 'https://www.instagram.com/wanychat.ofc/',
+  wanychatInstagramHandle: '@wanychat.ofc',
+  wanychatTiktok: 'https://www.tiktok.com/@wanychat',
+  wanychatTiktokHandle: '@wanychat',
 }
 
 const id = {
   meta: {
     title: 'remot.in · Social, engagement & infrastruktur cloud',
-    description: 'PT Remotin Cloud Infrastructure membangun produk social, engagement, dan infrastruktur cloud: Wanychat untuk auto-reply Instagram dan Remotin Play untuk mobil RC dari browser.',
+    description: 'PT Remotin Cloud Infrastructure membangun produk social, engagement, dan infrastruktur cloud: Wanychat untuk auto-reply Instagram, Facebook, TikTok & WhatsApp, dan Remotin Play untuk mobil RC dari browser.',
   },
   langName: 'Bahasa',
   announcement: {
-    text: 'Wanychat sudah live, auto DM & balas komentar Instagram',
+    text: 'Wanychat kini terhubung ke WhatsApp Business. Coba gratis 14 hari',
     cta: 'Coba sekarang',
     href: LINKS.wanychat,
   },
@@ -29,7 +34,7 @@ const id = {
     openMenu: 'Buka menu',
     closeMenu: 'Tutup menu',
     products: [
-      { title: 'Wanychat', sub: 'Social · auto DM & balas komentar Instagram/TikTok', href: LINKS.wanychat, icon: 'chat' as const },
+      { title: 'Wanychat', sub: 'Social · auto-reply Instagram, Facebook, TikTok & WhatsApp', href: LINKS.wanychat, icon: 'chat' as const },
       { title: 'Remotin Play', sub: 'Engagement · segera hadir', href: LINKS.play, icon: 'joy' as const },
     ],
     links: [
@@ -43,7 +48,7 @@ const id = {
   hero: {
     titleA: 'Kendalikan apa pun,',
     titleB: 'dari mana saja.',
-    sub: 'Remotin bergerak di tiga bidang: social, engagement, dan infrastructure. Dari auto-reply Instagram sampai pengalaman interaktif yang dikendalikan lewat browser, semuanya berjalan di atas cloud kami sendiri.',
+    sub: 'Remotin bergerak di tiga bidang: social, engagement, dan infrastructure. Dari auto-reply Instagram dan WhatsApp sampai pengalaman interaktif yang dikendalikan lewat browser, semuanya berjalan di atas cloud kami sendiri.',
     primary: 'Jelajahi produk',
     secondary: 'Hubungi kami',
     morphLabels: ['infrastructure', 'social', 'engagement'],
@@ -64,7 +69,7 @@ const id = {
         icon: 'chat' as const,
         name: 'Social',
         product: 'Wanychat',
-        body: 'Otomasi percakapan di media sosial. Komentar dibalas, DM terkirim, dan calon pembeli tidak terlewat.',
+        body: 'Otomasi percakapan di Instagram, Facebook, TikTok, dan WhatsApp. Komentar dibalas, DM terkirim, dan calon pembeli tidak terlewat.',
       },
       {
         icon: 'joy' as const,
@@ -93,7 +98,7 @@ const id = {
         href: LINKS.wanychat,
         soon: false,
         title: 'Komentar masuk, DM terkirim.',
-        body: 'Auto DM & balas komentar Instagram dengan kata kunci, tombol, follow-up, dan balasan AI.',
+        body: 'Auto DM & balas komentar Instagram, Facebook, dan TikTok, plus chat WhatsApp Business, dengan kata kunci, tombol, follow-up, dan balasan AI.',
         cta: 'Buka Wanychat',
       },
       {
@@ -119,9 +124,10 @@ const id = {
   wanychat: {
     pill: 'Wanychat',
     version: 'social · wanychat.remot.in',
-    title: 'Auto-reply Instagram & TikTok',
-    body: 'Setiap komentar dengan kata kunci langsung dibalas dan dikirimi DM berisi tombol, katalog, atau jawaban AI. Di TikTok, komentar dibalas otomatis dan spam disembunyikan. Daftar pakai email atau Google.',
-    official: 'Terhubung lewat API resmi Instagram (Meta) & TikTok API for Business',
+    title: 'Auto-reply Instagram, Facebook, TikTok & WhatsApp',
+    body: 'Setiap komentar dengan kata kunci langsung dibalas dan dikirimi DM berisi tombol, katalog, atau jawaban AI. Di WhatsApp Business (paket Bisnis), AI menjawab dari katalog dan stok, mencatat pesanan, lalu mengirim QRIS. Di TikTok, komentar dibalas otomatis dan spam disembunyikan. Daftar pakai email atau Google, coba paket Kreator gratis 14 hari.',
+    official: 'Terhubung lewat API resmi Meta (Instagram, Facebook, WhatsApp Business) & TikTok API for Business',
+    follow: 'Ikuti Wanychat',
     primary: 'Buka Wanychat',
     secondary: 'Tanya kami',
     stamp: 'balasan terkirim otomatis',
@@ -154,7 +160,7 @@ const id = {
         label: 'Jualan online',
         product: 'wanychat' as const,
         heading: 'Calon pembeli komentar “harga”, katalog langsung masuk DM.',
-        steps: ['Daftar & hubungkan Instagram/TikTok', 'Atur kata kunci & isi DM', 'Biarkan Wanychat bekerja 24 jam'],
+        steps: ['Daftar & hubungkan Instagram, Facebook, TikTok, atau WhatsApp', 'Atur kata kunci & isi DM', 'Biarkan Wanychat bekerja 24 jam'],
         cta: 'Buka Wanychat',
         href: LINKS.wanychat,
       },
@@ -205,6 +211,13 @@ const id = {
       },
       {
         tag: 'Rilis produk',
+        thumb: 'wa' as const,
+        title: 'Wanychat kini terhubung ke WhatsApp Business',
+        body: 'Di paket Bisnis, chat WhatsApp pelanggan dijawab AI dari katalog dan stok, pesanan dicatat, dan QRIS terkirim otomatis lewat API resmi Meta.',
+        href: LINKS.wanychat,
+      },
+      {
+        tag: 'Rilis produk',
         thumb: 'wanychat' as const,
         title: 'Wanychat: auto DM & balas komentar Instagram',
         body: 'Daftar, hubungkan Instagram atau TikTok, atur kata kunci, dan setiap komentar langsung dibalas lewat DM berisi tombol.',
@@ -251,6 +264,13 @@ const id = {
           { label: 'Partner', href: '#partner' },
         ],
       },
+      {
+        title: 'Ikuti Wanychat',
+        links: [
+          { label: 'Instagram ' + LINKS.wanychatInstagramHandle, href: LINKS.wanychatInstagram },
+          { label: 'TikTok ' + LINKS.wanychatTiktokHandle, href: LINKS.wanychatTiktok },
+        ],
+      },
     ],
     contactTitle: 'Kontak',
     contactForm: 'Form kontak',
@@ -288,11 +308,11 @@ export type Copy = typeof id
 const en: Copy = {
   meta: {
     title: 'remot.in · Social, engagement & cloud infrastructure',
-    description: 'PT Remotin Cloud Infrastructure builds social, engagement and cloud infrastructure products: Wanychat for Instagram auto-replies and Remotin Play for RC cars you drive from a browser.',
+    description: 'PT Remotin Cloud Infrastructure builds social, engagement and cloud infrastructure products: Wanychat for Instagram, Facebook, TikTok & WhatsApp auto-replies and Remotin Play for RC cars you drive from a browser.',
   },
   langName: 'Language',
   announcement: {
-    text: 'Wanychat is live: auto DMs & Instagram comment replies',
+    text: 'Wanychat now connects to WhatsApp Business. Try it free for 14 days',
     cta: 'Try it now',
     href: LINKS.wanychat,
   },
@@ -302,7 +322,7 @@ const en: Copy = {
     openMenu: 'Open menu',
     closeMenu: 'Close menu',
     products: [
-      { title: 'Wanychat', sub: 'Social · auto DMs & Instagram/TikTok comment replies', href: LINKS.wanychat, icon: 'chat' as const },
+      { title: 'Wanychat', sub: 'Social · Instagram, Facebook, TikTok & WhatsApp auto-replies', href: LINKS.wanychat, icon: 'chat' as const },
       { title: 'Remotin Play', sub: 'Engagement · coming soon', href: LINKS.play, icon: 'joy' as const },
     ],
     links: [
@@ -316,7 +336,7 @@ const en: Copy = {
   hero: {
     titleA: 'Control anything,',
     titleB: 'from anywhere.',
-    sub: 'Remotin works across three fields: social, engagement, and infrastructure. From Instagram auto-replies to interactive experiences you control in a browser, all of it runs on our own cloud.',
+    sub: 'Remotin works across three fields: social, engagement, and infrastructure. From Instagram and WhatsApp auto-replies to interactive experiences you control in a browser, all of it runs on our own cloud.',
     primary: 'Explore products',
     secondary: 'Contact us',
     morphLabels: ['infrastructure', 'social', 'engagement'],
@@ -337,7 +357,7 @@ const en: Copy = {
         icon: 'chat' as const,
         name: 'Social',
         product: 'Wanychat',
-        body: 'Conversation automation for social media. Comments get answered, DMs get sent, and no lead slips through.',
+        body: 'Conversation automation for Instagram, Facebook, TikTok, and WhatsApp. Comments get answered, DMs get sent, and no lead slips through.',
       },
       {
         icon: 'joy' as const,
@@ -366,7 +386,7 @@ const en: Copy = {
         href: LINKS.wanychat,
         soon: false,
         title: 'Comment in, DM out.',
-        body: 'Auto DMs & Instagram comment replies with keywords, buttons, follow-ups, and AI answers.',
+        body: 'Auto DMs & comment replies for Instagram, Facebook, and TikTok, plus WhatsApp Business chats, with keywords, buttons, follow-ups, and AI answers.',
         cta: 'Open Wanychat',
       },
       {
@@ -392,9 +412,10 @@ const en: Copy = {
   wanychat: {
     pill: 'Wanychat',
     version: 'social · wanychat.remot.in',
-    title: 'Instagram & TikTok auto-reply',
-    body: 'Every comment with a keyword gets an instant reply and a DM with buttons, a catalog, or an AI answer. On TikTok, comments get replied to automatically and spam gets hidden. Sign up with email or Google.',
-    official: 'Connected through the official Instagram API (Meta) & TikTok API for Business',
+    title: 'Instagram, Facebook, TikTok & WhatsApp auto-reply',
+    body: 'Every comment with a keyword gets an instant reply and a DM with buttons, a catalog, or an AI answer. On WhatsApp Business (Business plan), AI answers from your catalog and stock, records orders, and sends a QRIS code. On TikTok, comments get replied to automatically and spam gets hidden. Sign up with email or Google and try the Creator plan free for 14 days.',
+    official: 'Connected through the official Meta APIs (Instagram, Facebook, WhatsApp Business) & TikTok API for Business',
+    follow: 'Follow Wanychat',
     primary: 'Open Wanychat',
     secondary: 'Ask us',
     stamp: 'reply sent automatically',
@@ -427,7 +448,7 @@ const en: Copy = {
         label: 'Online sellers',
         product: 'wanychat' as const,
         heading: 'A shopper comments “price” and the catalog lands in their DMs.',
-        steps: ['Sign up & connect Instagram/TikTok', 'Set keywords & DM content', 'Let Wanychat work 24/7'],
+        steps: ['Sign up & connect Instagram, Facebook, TikTok, or WhatsApp', 'Set keywords & DM content', 'Let Wanychat work 24/7'],
         cta: 'Open Wanychat',
         href: LINKS.wanychat,
       },
@@ -478,6 +499,13 @@ const en: Copy = {
       },
       {
         tag: 'Product release',
+        thumb: 'wa' as const,
+        title: 'Wanychat now connects to WhatsApp Business',
+        body: 'On the Business plan, customer WhatsApp chats are answered by AI from your catalog and stock, orders get recorded, and QRIS codes go out automatically through the official Meta API.',
+        href: LINKS.wanychat,
+      },
+      {
+        tag: 'Product release',
         thumb: 'wanychat' as const,
         title: 'Wanychat: auto DMs & Instagram comment replies',
         body: 'Sign up, connect Instagram or TikTok, set your keywords, and every comment gets a DM reply with buttons.',
@@ -522,6 +550,13 @@ const en: Copy = {
           { label: 'Fields', href: '#bidang' },
           { label: 'Ecosystem', href: '#produk' },
           { label: 'Partners', href: '#partner' },
+        ],
+      },
+      {
+        title: 'Follow Wanychat',
+        links: [
+          { label: 'Instagram ' + LINKS.wanychatInstagramHandle, href: LINKS.wanychatInstagram },
+          { label: 'TikTok ' + LINKS.wanychatTiktokHandle, href: LINKS.wanychatTiktok },
         ],
       },
     ],
