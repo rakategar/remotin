@@ -323,8 +323,12 @@ section { scroll-margin-top: var(--top); }
 .note .body { margin-top: 10px; display: -webkit-box; -webkit-line-clamp: 3; -webkit-box-orient: vertical; overflow: hidden; }
 .note .link { margin-top: auto; padding-top: 20px; }
 .th-brand { background: #f7efe1; display: grid; place-items: center; }
-.th-wany { background: #ff8fb1; display: grid; place-items: center; }
-.th-wany img { width: 92px; border-radius: 22px; transform: rotate(-6deg); box-shadow: 6px 6px 0 #111; }
+.th-wany { background: #e9f6c4; display: grid; place-items: center; }
+.th-wany img { width: 104px; transform: rotate(-6deg); filter: drop-shadow(0 10px 18px rgba(60, 90, 10, .25)); }
+.th-wa { display: flex; align-items: center; justify-content: center; gap: 14px; background: #dcf8c6; }
+.th-wa img { width: 84px; }
+.th-wa img.wa { width: 72px; transform: rotate(6deg); filter: none; }
+.th-wa .th-plus { font-size: 34px; font-weight: 500; color: #1f7a3a; }
 .th-grid { background: radial-gradient(circle, #9db5ff 1.4px, transparent 1.6px) 0 0/16px 16px, linear-gradient(135deg, #eef3ff, #dbe5ff); display: grid; place-items: center; }
 .th-grid span { font-family: var(--font-logo); font-style: italic; font-weight: 800; font-size: 40px; color: var(--blue); letter-spacing: -0.03em; }
 .th-car img { width: 100%; height: 100%; object-fit: cover; }
@@ -334,7 +338,7 @@ section { scroll-margin-top: var(--top); }
 
 /* footer */
 .footer { margin-top: 160px; background: var(--ink); color: #fff; padding: 72px 0 32px; overflow: hidden; }
-.f-top { display: grid; grid-template-columns: 1.3fr repeat(3, 1fr); gap: 40px; }
+.f-top { display: grid; grid-template-columns: 1.3fr repeat(4, 1fr); gap: 32px; }
 .f-top .body { color: #9a9cab; margin-top: 18px; max-width: 320px; }
 .f-col h4 { margin: 0 0 22px; font-family: var(--font-label); font-size: 12px; font-weight: 500; letter-spacing: .12em; text-transform: uppercase; color: #7d8090; }
 .f-col a { display: block; font-family: var(--font-label); font-size: 14px; font-weight: 500; letter-spacing: .12em; text-transform: uppercase; margin-bottom: 18px; transition: color .2s; }
@@ -422,3 +426,7 @@ section { scroll-margin-top: var(--top); }
 /* Baris integrasi resmi (logo kanal) di kartu Wanychat */
 .official { display: flex; align-items: center; gap: 8px; flex-wrap: wrap; margin: 0 0 22px; font-size: 14px; opacity: .85; }
 .official img { width: 22px; height: 22px; object-fit: contain; }
+.official.follow { margin-top: -12px; gap: 12px; }
+.official.follow a { display: inline-flex; align-items: center; gap: 6px; color: inherit; text-decoration: none; padding: 4px 10px 4px 6px; border-radius: 999px; background: rgba(0, 0, 0, .05); }
+.official.follow a:hover { background: rgba(0, 0, 0, .09); }
+.official.follow img { width: 18px; height: 18px; }
