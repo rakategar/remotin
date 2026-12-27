@@ -18,4 +18,7 @@ export const Sparkle = ({ size = 16 }: P) => <svg {...s(size)} fill="currentColo
 export const Mail = ({ size = 18 }: P) => <svg {...s(size)}><rect x="3" y="5" width="18" height="14" rx="3" /><path d="m4 7 8 6 8-6" /></svg>
 export const Joy = ({ size = 20 }: P) => <svg {...s(size)}><circle cx="12" cy="6" r="3.2" /><path d="M12 9.2V15" /><path d="M4 16.5 6 14h12l2 2.5v1.5a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2v-1.5Z" /><path d="M7.5 17h.01M16.5 17h.01" strokeWidth={2.2} /></svg>
 export const Instagram = ({ size = 20 }: P) => <svg {...s(size)}><rect x="3" y="3" width="18" height="18" rx="5" /><circle cx="12" cy="12" r="4" /><path d="M17.5 6.5h.01" strokeWidth={2.4} /></svg>
+export const Facebook = ({ size = 20 }: P) => <svg {...s(size)}><path d="M14 21v-7.5h2.8l.5-3.3H14V8.1c0-1 .5-1.7 1.8-1.7h1.7V3.4c-.5-.1-1.4-.2-2.3-.2-2.6 0-4.4 1.6-4.4 4.4v2.6H8v3.3h2.8V21" /></svg>
+export const Tiktok = ({ size = 20 }: P) => <svg {...s(size)}><path d="M14 3v12.2a3.8 3.8 0 1 1-3.8-3.8" /><path d="M14 3c.3 2.8 2.2 4.7 5 5" /></svg>
+export const Pin = ({ size = 20 }: P) => <svg {...s(size)}><path d="M12 21s7-6.2 7-11.5a7 7 0 1 0-14 0C5 14.8 12 21 12 21Z" /><circle cx="12" cy="9.5" r="2.5" /></svg>
 export const Check = ({ size = 28 }: P) => <svg {...s(size)} strokeWidth={2}><path d="m5 12.5 4.5 4.5L19 7.5" /></svg>

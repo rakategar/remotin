@@ -1,12 +1,13 @@
 import { useEffect, useRef, useState, type CSSProperties, type KeyboardEvent } from 'react'
-import { LINKS, type Copy } from '../content'
+import { ADDRESS_LINES, LINKS, MAPS_URL, type Copy } from '../content'
 import { useLang } from '../lib/i18n'
 import { external, href } from '../lib/route'
 import { media, partnerLogos } from '../media'
 import { reducedMotion, useInView } from '../lib/motion'
 import { ChatDemo, PlayDemo } from './Demos'
-import { Arrow, ArrowUR, Chat, Cloud, Instagram, Joy, Mail } from './Icons'
+import { Arrow, ArrowUR, Chat, Cloud, Joy, Mail } from './Icons'
 import { Logo, Mark } from './Logo'
+import { SOCIALS } from './socials'
 import { VoxelMorph } from './VoxelMorph'
 
 const d = (ms: number) => ({ ['--d' as string]: `${ms}ms` }) as CSSProperties
@@ -205,6 +206,9 @@ export function Products() {
               <span>{wanychat.follow}:</span>
               <a href={LINKS.wanychatInstagram} target="_blank" rel="noopener">
                 <img src="/brand/instagram.png" alt="" width={18} height={18} loading="lazy" /> {LINKS.wanychatInstagramHandle}
+              </a>
+              <a href={LINKS.wanychatFacebook} target="_blank" rel="noopener">
+                <img src="/brand/facebook.png" alt="" width={18} height={18} loading="lazy" /> {LINKS.wanychatFacebookHandle}
               </a>
               <a href={LINKS.wanychatTiktok} target="_blank" rel="noopener">
                 <img src="/brand/tiktok.png" alt="" width={18} height={18} loading="lazy" /> {LINKS.wanychatTiktokHandle}
@@ -506,11 +510,24 @@ export function Footer() {
             <a className="mail" href={LINKS.contact}>
               {LINKS.email}
             </a>
-            <a className="f-ig" href={LINKS.instagram} target="_blank" rel="noopener" aria-label={`Instagram ${LINKS.instagramHandle}`}>
-              <span className="f-ig-ic">
-                <Instagram size={20} />
-              </span>
-              {LINKS.instagramHandle}
+            {SOCIALS.map(({ name, handle, href, Icon }) => (
+              <a key={name} className="f-ig" href={href} target="_blank" rel="noopener" aria-label={`${name} ${handle}`}>
+                <span className="f-ig-ic">
+                  <Icon size={20} />
+                </span>
+                {handle}
+              </a>
+            ))}
+          </div>
+          <div className="f-col">
+            <h4>{footer.addressTitle}</h4>
+            <address className="f-addr">
+              {ADDRESS_LINES.map((l) => (
+                <span key={l}>{l}</span>
+              ))}
+            </address>
+            <a className="mail" href={MAPS_URL} target="_blank" rel="noopener">
+              {footer.maps}
             </a>
           </div>
         </div>

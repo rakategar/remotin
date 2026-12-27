@@ -338,13 +338,16 @@ section { scroll-margin-top: var(--top); }
 
 /* footer */
 .footer { margin-top: 160px; background: var(--ink); color: #fff; padding: 72px 0 32px; overflow: hidden; }
-.f-top { display: grid; grid-template-columns: 1.3fr repeat(4, 1fr); gap: 32px; }
+.f-top { display: grid; grid-template-columns: 1.3fr .8fr .8fr 1fr 1.4fr; gap: 32px; }
 .f-top .body { color: #9a9cab; margin-top: 18px; max-width: 320px; }
 .f-col h4 { margin: 0 0 22px; font-family: var(--font-label); font-size: 12px; font-weight: 500; letter-spacing: .12em; text-transform: uppercase; color: #7d8090; }
 .f-col a { display: block; font-family: var(--font-label); font-size: 14px; font-weight: 500; letter-spacing: .12em; text-transform: uppercase; margin-bottom: 18px; transition: color .2s; }
 .f-col a:hover { color: var(--blue-soft); }
 .f-col a.mail { text-transform: none; letter-spacing: .02em; }
 .f-col a.f-ig { display: inline-flex; align-items: center; gap: 10px; text-transform: none; letter-spacing: .02em; }
+.f-col a.f-ig { display: flex; margin-bottom: 12px; }
+.f-addr { font-style: normal; font-size: 14px; line-height: 1.6; color: #c9cbd6; margin-bottom: 18px; }
+.f-addr span { display: block; }
 .f-ig-ic { width: 40px; height: 40px; border-radius: 50%; display: grid; place-items: center; border: 1px solid rgba(255,255,255,.18); transition: background-color .25s, border-color .25s, transform .35s var(--ease); }
 .f-ig:hover .f-ig-ic { background: var(--blue); border-color: var(--blue); color: #fff; transform: rotate(-8deg) scale(1.06); }
 .f-big { margin-top: 80px; font-family: var(--font-logo); font-style: italic; font-weight: 800; font-size: clamp(64px, 17vw, 280px); line-height: .9; letter-spacing: -0.05em; color: transparent; -webkit-text-stroke: 1px rgba(255,255,255,.16); white-space: nowrap; user-select: none; background: linear-gradient(90deg, var(--blue) 0 0) no-repeat; background-size: var(--fill, 0%) 100%; -webkit-background-clip: text; background-clip: text; transition: background-size .1s linear; }
@@ -395,6 +398,8 @@ section { scroll-margin-top: var(--top); }
 .way { display: flex; align-items: center; gap: 16px; padding: 14px 18px; border-radius: 20px; background: var(--card); transition: background-color .25s, transform .3s var(--ease); }
 .way:hover { background: var(--blue-pale); transform: translateX(4px); }
 .way small { display: block; font-family: var(--font-label); font-size: 11px; letter-spacing: .1em; text-transform: uppercase; color: var(--grey-500); margin-bottom: 2px; }
+.way address { font-style: normal; }
+.way address span { display: block; line-height: 1.5; }
 .way-ic { width: 44px; height: 44px; border-radius: 14px; background: #fff; display: grid; place-items: center; color: var(--blue); flex: none; }
 .contact-card { padding: 40px; border-radius: var(--r-card); background: #fff; box-shadow: 0 30px 80px -40px rgba(27,29,42,.25); border: 1px solid var(--grey-200); }
 .cform { display: grid; gap: 18px; }
