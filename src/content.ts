@@ -8,14 +8,20 @@ export const LINKS = {
   play: 'https://play.remot.in',
   email: 'contact@remot.in',
   contact: '/contact',
-  instagram: 'https://instagram.com/remot.in',
-  instagramHandle: '@remot.in',
-  // Akun resmi Wanychat
+  // Akun resmi Wanychat, dipakai juga sebagai kontak media sosial remot.in
   wanychatInstagram: 'https://www.instagram.com/wanychat.ofc/',
   wanychatInstagramHandle: '@wanychat.ofc',
   wanychatTiktok: 'https://www.tiktok.com/@wanychat',
   wanychatTiktokHandle: '@wanychat',
+  wanychatFacebook: 'https://www.facebook.com/profile.php?id=61597447837233',
+  wanychatFacebookHandle: 'Wanychat',
 }
+
+// Alamat kantor sesuai NIB. Harus identik dengan alamat di wanychat.remot.in (dipakai untuk verifikasi bisnis Meta).
+export const ADDRESS_LINES = ['Perumahan Griya Lestari Indah 3 No.19', 'Desa/Kelurahan Sumurgung, Kec. Palang', 'Kab. Tuban, Provinsi Jawa Timur 62319']
+export const MAPS_URL =
+  'https://www.google.com/maps/search/?api=1&query=' +
+  encodeURIComponent('Perumahan Griya Lestari Indah 3, Sumurgung, Palang, Tuban, Jawa Timur 62319')
 
 const id = {
   meta: {
@@ -264,16 +270,11 @@ const id = {
           { label: 'Partner', href: '#partner' },
         ],
       },
-      {
-        title: 'Ikuti Wanychat',
-        links: [
-          { label: 'Instagram ' + LINKS.wanychatInstagramHandle, href: LINKS.wanychatInstagram },
-          { label: 'TikTok ' + LINKS.wanychatTiktokHandle, href: LINKS.wanychatTiktok },
-        ],
-      },
     ],
     contactTitle: 'Kontak',
     contactForm: 'Form kontak',
+    addressTitle: 'Alamat',
+    maps: 'Buka di Google Maps',
     legal: 'PT Remotin Cloud Infrastructure',
   },
   contact: {
@@ -281,7 +282,7 @@ const id = {
     title: 'Ceritakan apa yang ingin kamu bangun.',
     sub: 'Isi form ini dan pesanmu langsung masuk ke tim kami di contact@remot.in. Kami biasanya membalas dalam 1 sampai 2 hari kerja.',
     emailLabel: 'Email',
-    igLabel: 'Instagram',
+    addressLabel: 'Alamat kantor',
     name: 'Nama',
     namePh: 'Nama lengkap',
     email: 'Email',
@@ -552,16 +553,11 @@ const en: Copy = {
           { label: 'Partners', href: '#partner' },
         ],
       },
-      {
-        title: 'Follow Wanychat',
-        links: [
-          { label: 'Instagram ' + LINKS.wanychatInstagramHandle, href: LINKS.wanychatInstagram },
-          { label: 'TikTok ' + LINKS.wanychatTiktokHandle, href: LINKS.wanychatTiktok },
-        ],
-      },
     ],
     contactTitle: 'Contact',
     contactForm: 'Contact form',
+    addressTitle: 'Address',
+    maps: 'Open in Google Maps',
     legal: 'PT Remotin Cloud Infrastructure',
   },
   contact: {
@@ -569,7 +565,7 @@ const en: Copy = {
     title: 'Tell us what you want to build.',
     sub: 'Fill in this form and your message goes straight to our team at contact@remot.in. We usually reply within 1 to 2 business days.',
     emailLabel: 'Email',
-    igLabel: 'Instagram',
+    addressLabel: 'Office address',
     name: 'Name',
     namePh: 'Full name',
     email: 'Email',

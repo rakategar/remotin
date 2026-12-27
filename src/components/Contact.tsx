@@ -1,7 +1,8 @@
 import { useState, type FormEvent } from 'react'
-import { LINKS } from '../content'
+import { ADDRESS_LINES, LINKS, MAPS_URL } from '../content'
 import { useLang } from '../lib/i18n'
-import { Arrow, Check, Instagram, Mail } from './Icons'
+import { SOCIALS } from './socials'
+import { Arrow, Check, Mail, Pin } from './Icons'
 
 type Status = 'idle' | 'sending' | 'sent' | 'error' | 'invalid'
 
@@ -54,14 +55,27 @@ export function ContactPage() {
                 {LINKS.email}
               </span>
             </a>
-            <a href={LINKS.instagram} target="_blank" rel="noopener" className="way">
+            {SOCIALS.map(({ name, handle, href, Icon }) => (
+              <a key={name} href={href} target="_blank" rel="noopener" className="way">
+                <span className="way-ic">
+                  <Icon />
+                </span>
+                <span>
+                  <small>{name}</small>
+                  {handle}
+                </span>
+              </a>
+            ))}
+            <a href={MAPS_URL} target="_blank" rel="noopener" className="way">
               <span className="way-ic">
-                <Instagram />
+                <Pin />
               </span>
-              <span>
-                <small>{t.igLabel}</small>
-                {LINKS.instagramHandle}
-              </span>
+              <address>
+                <small>{t.addressLabel}</small>
+                {ADDRESS_LINES.map((l) => (
+                  <span key={l}>{l}</span>
+                ))}
+              </address>
             </a>
           </div>
         </div>
